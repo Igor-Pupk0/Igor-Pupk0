@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" width="1280" height="360">
+<defs>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+    <path d="M32 0H0V32" fill="none" stroke="#13232d" stroke-width="1"/>
+  </pattern>
+  <pattern id="scan" width="8" height="4" patternUnits="userSpaceOnUse">
+    <rect width="8" height="1" y="0" fill="#00ff66" opacity=".8"/>
+    <rect width="4" height="1" y="2" fill="#00ff66" opacity=".28"/>
+  </pattern>
+  <pattern id="tick" width="64" height="12" patternUnits="userSpaceOnUse">
+    <path d="M0 12V6M32 12V9" stroke="#00ff66" stroke-opacity=".45" stroke-width="1"/>
+  </pattern>
+  <mask id="cut">
+    <rect width="1280" height="360" fill="white"/>
+    <text x="58" y="188" font-family="'JetBrains Mono','DejaVu Sans Mono','Liberation Mono',monospace" font-size="112" font-weight="700" letter-spacing="1" fill="black">IGOR PUPKO</text>
+  </mask>
+  <clipPath id="left"><rect x="0" y="70" width="760" height="150"/></clipPath>
+</defs>
+<rect width="1280" height="360" fill="#070b10"/>
+<rect width="1280" height="360" fill="url(#grid)" opacity=".8"/>
+<g>
+<circle cx="1010" cy="176" r="34" fill="none" stroke="#00ff66" stroke-opacity="0.34" stroke-width="1"/><circle cx="1010" cy="176" r="68" fill="none" stroke="#00ff66" stroke-opacity="0.28" stroke-width="1"/><circle cx="1010" cy="176" r="102" fill="none" stroke="#00ff66" stroke-opacity="0.22" stroke-width="1"/><circle cx="1010" cy="176" r="136" fill="none" stroke="#00ff66" stroke-opacity="0.16" stroke-width="1" stroke-dasharray="3 5"/><line x1="1146.0" y1="176.0" x2="1152.0" y2="176.0" stroke="#00ff66" stroke-opacity=".45" stroke-width="1"/><line x1="1141.4" y1="140.8" x2="1144.3" y2="140.0" stroke="#00ff66" stroke-opacity=".45" stroke-width="1"/><line x1="1127.8" y1="108.0" x2="1130.4" y2="106.5" stroke="#00ff66" stroke-opacity=".45" stroke-width="1"/><line x1="1106.2" y1="79.8" x2="1110.4" y2="75.6" stroke="#00ff66" stroke-opacity=".45" stroke-width="1"/><line x1="1078.0" y1="58.2" x2="1079.5" y2="55.6" stroke="#00ff66" stroke-opacity=".45" stroke-width="1"/><line x1="1045.2" y1="44.6" x2="1046.0" y2="41.7" stroke="#00ff66" stroke-opacity=".45" stroke-width="1"/><line x1="1010.0" y1="40.0" x2="1010.0" y2="34.0" stroke="#00ff66" stroke-opacity=".45" stroke-width="1"/><line x1="974.8" y1="44.6" x2="974.0" y2="41.7" stroke="#00ff66" stroke-opacity=".45" stroke-width="1"/><line x1="942.0" y1="58.2" x2="940.5" y2="55.6" stroke="#00ff66" stroke-opacity=".45" stroke-width="1"/><line x1="913.8" y1="79.8" x2="909.6" y2="75.6" stroke="#00ff66" stroke-opacity=".45" stroke-width="1"/><line x1="892.2" y1="108.0" x2="889.6" y2="106.5" stroke="#00ff66" stroke-opacity=".45" stroke-width="1"/><line x1="878.6" y1="140.8" x2="875.7" y2="140.0" stroke="#00ff66" stroke-opacity=".45" stroke-width="1"/><line x1="874.0" y1="176.0" x2="868.0" y2="176.0" stroke="#00ff66" stroke-opacity=".45" stroke-width="1"/><line x1="878.6" y1="211.2" x2="875.7" y2="212.0" stroke="#00ff66" stroke-opacity=".45" stroke-width="1"/><line x1="892.2" y1="244.0" x2="889.6" y2="245.5" stroke="#00ff66" stroke-opacity=".45" stroke-width="1"/><line x1="913.8" y1="272.2" x2="909.6" y2="276.4" stroke="#00ff66" stroke-opacity=".45" stroke-width="1"/><line x1="942.0" y1="293.8" x2="940.5" y2="296.4" stroke="#00ff66" stroke-opacity=".45" stroke-width="1"/><line x1="974.8" y1="307.4" x2="974.0" y2="310.3" stroke="#00ff66" stroke-opacity=".45" stroke-width="1"/><line x1="1010.0" y1="312.0" x2="1010.0" y2="318.0" stroke="#00ff66" stroke-opacity=".45" stroke-width="1"/><line x1="1045.2" y1="307.4" x2="1046.0" y2="310.3" stroke="#00ff66" stroke-opacity=".45" stroke-width="1"/><line x1="1078.0" y1="293.8" x2="1079.5" y2="296.4" stroke="#00ff66" stroke-opacity=".45" stroke-width="1"/><line x1="1106.2" y1="272.2" x2="1110.4" y2="276.4" stroke="#00ff66" stroke-opacity=".45" stroke-width="1"/><line x1="1127.8" y1="244.0" x2="1130.4" y2="245.5" stroke="#00ff66" stroke-opacity=".45" stroke-width="1"/><line x1="1141.4" y1="211.2" x2="1144.3" y2="212.0" stroke="#00ff66" stroke-opacity=".45" stroke-width="1"/>
+<line x1="874" y1="176" x2="1146" y2="176" stroke="#00ff66" stroke-opacity=".12" stroke-width="1"/>
+<line x1="1010" y1="40" x2="1010" y2="312" stroke="#00ff66" stroke-opacity=".12" stroke-width="1"/>
+<path d="M1010 176 L1060.9 302.1 A136 136 0 0 1 1130.1 239.8 Z" fill="#00ff66" opacity=".10"/>
+<line x1="1010" y1="176" x2="1130.1" y2="239.8" stroke="#00ff66" stroke-width="2" opacity=".9"/>
+<circle cx="955" cy="118" r="2.4" fill="#f59e0b" opacity=".85"/><circle cx="1058" cy="150" r="1.8" fill="#f59e0b" opacity=".85"/><circle cx="983" cy="224" r="2.0" fill="#f59e0b" opacity=".85"/>
+<circle cx="1010" cy="176" r="2.5" fill="#00ff66"/>
+<text x="874" y="26" font-family="'JetBrains Mono','DejaVu Sans Mono','Liberation Mono',monospace" font-size="16" fill="#00ff66" opacity=".65" letter-spacing="2">SURFACE / RECON</text>
+</g>
+<rect x="0" y="70" width="760" height="150" fill="url(#scan)" clip-path="url(#left)" opacity=".9"/>
+<rect width="760" height="360" fill="#070b10" opacity=".92" mask="url(#cut)"/>
+<text x="60" y="58" font-family="'JetBrains Mono','DejaVu Sans Mono','Liberation Mono',monospace" font-size="18" fill="#f59e0b" letter-spacing="1">&gt; igor@arch ~ $ whoami</text>
+<text x="60" y="226" font-family="'JetBrains Mono','DejaVu Sans Mono','Liberation Mono',monospace" font-size="17" fill="#d7dee6" letter-spacing="2.2">OFFENSIVE SECURITY / REVERSE ENGINEERING / AI-AGENT RED TEAMING</text>
+<text x="60" y="255" font-family="'JetBrains Mono','DejaVu Sans Mono','Liberation Mono',monospace" font-size="17" fill="#38bdf8" letter-spacing="1.6">python middle+  ·  rust middle  ·  c++ junior  ·  arch linux</text>
+<line x1="60" y1="298" x2="1220" y2="298" stroke="#00ff66" stroke-opacity=".3" stroke-width="1"/>
+<rect x="60" y="286" width="1160" height="12" fill="url(#tick)" opacity=".8"/>
+<text x="60" y="334" font-family="'JetBrains Mono','DejaVu Sans Mono','Liberation Mono',monospace" font-size="16" fill="#5f7f88" letter-spacing="1.5">github.com/Igor-Pupk0</text>
+<text x="1220" y="334" text-anchor="end" font-family="'JetBrains Mono','DejaVu Sans Mono','Liberation Mono',monospace" font-size="16" fill="#5f7f88" letter-spacing="1.5">igor_pupko@proton.me</text>
+</svg>
